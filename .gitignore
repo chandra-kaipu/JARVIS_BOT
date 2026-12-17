@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+node_modules/
+dist/
+backend/data/tara.db*
+backend/data/indices/*
+backend/data/uploads/*
+backend/data/screenshots/*
+backend/data/audio_cache/*
+backend/test_lecture_notes.pdf
+backend/*.png
+.vscode/
+.idea/
